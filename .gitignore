@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+拆分章节/
+有声书/
+*.epub
+*.mp3
